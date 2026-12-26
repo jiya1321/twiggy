@@ -21,7 +21,7 @@ const EXPECTED_DISHES_PER_RESTAURANT = 25;
 
 // Resolve dataset folder relative to this file so it works regardless of terminal cwd.
 // Works both in dev (src/services -> ../../dataset) and build (dist/services -> ../../dataset).
-const DATASET_DIR = path.resolve(__dirname, '..', '..', 'dataset');
+const DATASET_DIR = path.join(process.cwd(), 'dataset');
 const RESTAURANTS_PATH = path.join(DATASET_DIR, 'restaurants.json');
 const DISHES_PATH = path.join(DATASET_DIR, 'dishes.json');
 
