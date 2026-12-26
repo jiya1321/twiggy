@@ -4,7 +4,12 @@
     "app": {
       "root": ".",
       "framework": "express",
-      "entrypoint": "src/app.ts"
+      "entrypoint": "src/app.ts",
+      "functions": {
+        "src/app.ts": {
+          "includeFiles": "dataset/**/*.json"
+        }
+      }
     },
     "frontend": {
       "root": "frontend",
@@ -14,21 +19,15 @@
   "rewrites": [
     {
       "source": "/api/(.*)",
-      "destination": {
-        "service": "app"
-      }
+      "destination": { "service": "app" }
     },
     {
       "source": "/mcp(.*)",
-      "destination": {
-        "service": "app"
-      }
+      "destination": { "service": "app" }
     },
     {
       "source": "/(.*)",
-      "destination": {
-        "service": "frontend"
-      }
+      "destination": { "service": "frontend" }
     }
   ]
 }
