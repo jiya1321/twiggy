@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Environment variables (never commit real secrets)
+.env
+.env.*
+frontend/.env
+frontend/.env.*
+!.env.example
+!frontend/.env.example
+
+# Compiled TypeScript & Vite build output
+dist/
+frontend/dist/
+
+# Generated evaluation reports
+reports/
+
+# Persistent local stores (contains hashed passwords, emails, orders, chats)
+data/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
